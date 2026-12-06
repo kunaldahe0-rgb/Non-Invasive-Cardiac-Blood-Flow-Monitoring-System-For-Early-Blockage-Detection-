@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Secrets - never commit Wi-Fi passwords or Blynk tokens
+secrets.h
+config.h
+.env
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large generated model files (keep the final one only if you want it in the repo)
+ml/models/*.joblib
